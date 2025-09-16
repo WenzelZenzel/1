@@ -1,0 +1,1133 @@
+﻿ID,Name,Age,Faculty,Average_Grade,Status,Year,Gender
+1,Mr. Joseph Johnson,30,Economics,4.81,Expelled,2,Male
+2,Mrs. Margaret Garcia,18,Computer Science,2.66,Graduate,2,Female
+3,Mr. John Wilson,17,Medicine,4.99,Academic Leave,3,Male
+4,Miss Barbara Jones,29,History,2.5,Studying,2,Female
+5,Mr. William Davis,29,Philology,3.43,Studying,4,Male
+6,Mr. William Garcia,30,Law,2.59,Academic Leave,2,Male
+7,Mr. William Garcia,24,Medicine,2.04,Graduate,1,Male
+8,Mr. David Miller,17,Economics,3.79,Studying,5,Male
+9,Miss Patricia Miller,24,Medicine,4.7,Expelled,5,Female
+10,Miss Linda Jones,30,Mathematics,4.7,Graduate,3,Female
+11,Mrs. Susan Garcia,25,Law,3.95,Academic Leave,5,Female
+12,Mrs. Mary Wilson,17,Mathematics,2.84,Expelled,2,Female
+13,Mr. Robert Miller,17,Medicine,2.82,Graduate,3,Male
+14,Ms. Jennifer Jones,20,Law,3.99,Studying,3,Female
+15,Mr. David Taylor,17,Computer Science,3.56,Graduate,4,Male
+16,Mrs. Maria Garcia,24,History,3.81,Studying,6,Female
+17,Mr. Joseph Taylor,20,Law,4.01,Academic Leave,6,Male
+18,Mrs. Patricia Miller,25,Mathematics,2.09,Expelled,1,Female
+19,Mr. James Taylor,22,History,4.24,Expelled,1,Male
+20,Mr. Charles Taylor,19,Economics,3.86,Academic Leave,3,Male
+21,Miss Patricia Wilson,27,Physics,2.63,Expelled,2,Female
+22,Mr. Michael Johnson,18,Physics,2.88,Expelled,5,Male
+23,Mrs. Susan Taylor,28,Medicine,2.17,Graduate,2,Female
+24,Mrs. Linda Miller,25,Computer Science,4.69,Academic Leave,5,Female
+25,Mr. Joseph Miller,26,Law,3.51,Graduate,5,Male
+26,Mr. Charles Smith,29,History,2.58,Graduate,6,Male
+27,Mr. Richard Garcia,26,Physics,2.72,Expelled,2,Male
+28,Mr. Thomas Johnson,23,Physics,3.0,Studying,2,Male
+29,Ms. Linda Wilson,20,Medicine,2.15,Studying,6,Female
+30,Mr. James Williams,29,History,4.48,Academic Leave,2,Male
+31,Ms. Patricia Davis,24,Economics,2.14,Academic Leave,2,Female
+32,Mrs. Susan Garcia,20,Philology,4.98,Expelled,3,Female
+33,Ms. Jennifer Jones,23,History,2.86,Academic Leave,4,Female
+34,Mr. James Williams,29,Law,3.36,Academic Leave,5,Male
+35,Mr. William Taylor,21,History,3.88,Academic Leave,3,Male
+36,Mrs. Barbara Wilson,21,Medicine,3.76,Graduate,5,Female
+37,Mr. Joseph Jones,20,Law,4.38,Graduate,6,Male
+38,Ms. Maria Wilson,24,Mathematics,3.56,Expelled,6,Female
+39,Mr. Joseph Miller,20,Computer Science,3.5,Studying,6,Male
+40,Mrs. Elizabeth Brown,21,Mathematics,4.2,Academic Leave,1,Female
+41,Mr. David Brown,20,Computer Science,3.66,Graduate,1,Male
+42,Ms. Patricia Garcia,22,Physics,2.55,Graduate,5,Female
+43,Mr. Michael Johnson,22,Law,4.7,Academic Leave,4,Male
+44,Mr. Michael Taylor,25,Mathematics,4.44,Studying,2,Male
+45,Ms. Susan Brown,25,Mathematics,3.13,Expelled,3,Female
+46,Mr. Joseph Johnson,20,Computer Science,4.5,Academic Leave,4,Male
+47,Mrs. Maria Williams,20,Mathematics,2.53,Graduate,1,Female
+48,Mr. William Garcia,17,Economics,3.42,Expelled,1,Male
+49,Mr. Thomas Brown,30,Physics,3.48,Academic Leave,6,Male
+50,Ms. Elizabeth Miller,17,Economics,2.93,Studying,4,Female
+51,Ms. Margaret Wilson,25,History,4.13,Expelled,4,Female
+52,Ms. Dorothy Garcia,22,Mathematics,2.22,Expelled,2,Female
+53,Mr. David Johnson,18,Computer Science,2.51,Academic Leave,2,Male
+54,Mr. Joseph Smith,26,History,2.09,Studying,1,Male
+55,Mr. Thomas Davis,23,Physics,3.69,Graduate,4,Male
+56,Mr. Robert Johnson,24,History,4.5,Graduate,6,Male
+57,Ms. Elizabeth Garcia,25,Philology,2.92,Academic Leave,5,Female
+58,Mr. David Wilson,23,Economics,5.0,Graduate,5,Male
+59,Ms. Susan Williams,27,Law,3.04,Expelled,3,Female
+60,Miss Barbara Smith,21,Philology,3.53,Academic Leave,2,Female
+61,Mr. David Williams,27,Economics,2.73,Academic Leave,1,Male
+62,Mrs. Susan Davis,22,History,2.27,Academic Leave,1,Female
+63,Mr. James Davis,18,History,4.79,Studying,4,Male
+64,Miss Mary Wilson,25,Physics,4.15,Graduate,5,Female
+65,Mrs. Elizabeth Davis,22,Mathematics,2.83,Graduate,1,Female
+66,Mr. David Johnson,30,Physics,4.12,Studying,4,Male
+67,Mr. David Taylor,17,Law,4.25,Expelled,4,Male
+68,Mr. Thomas Garcia,25,History,3.77,Expelled,6,Male
+69,Mr. Thomas Taylor,17,Law,2.64,Academic Leave,4,Male
+70,Mr. Thomas Wilson,30,Economics,2.38,Expelled,1,Male
+71,Mrs. Dorothy Brown,30,History,3.13,Graduate,6,Female
+72,Miss Mary Johnson,23,Philology,4.04,Graduate,1,Female
+73,Mr. David Miller,17,Philology,3.05,Expelled,1,Male
+74,Ms. Patricia Wilson,20,Economics,3.74,Graduate,4,Female
+75,Ms. Patricia Miller,22,Physics,2.58,Studying,6,Female
+76,Ms. Susan Williams,30,Medicine,3.69,Graduate,2,Female
+77,Mr. John Davis,17,Medicine,4.6,Expelled,6,Male
+78,Mrs. Susan Williams,28,Law,2.59,Graduate,4,Female
+79,Mr. James Brown,20,Physics,4.12,Graduate,4,Male
+80,Miss Jennifer Johnson,18,History,3.78,Academic Leave,5,Female
+81,Ms. Dorothy Wilson,27,Economics,4.91,Academic Leave,2,Female
+82,Mr. Thomas Wilson,27,History,5.0,Graduate,3,Male
+83,Ms. Elizabeth Taylor,20,Computer Science,3.02,Academic Leave,1,Female
+84,Mr. Richard Williams,19,Philology,3.98,Expelled,3,Male
+85,Mr. James Taylor,20,Economics,2.36,Expelled,1,Male
+86,Mr. Richard Taylor,29,History,2.75,Studying,5,Male
+87,Mr. Richard Davis,20,Physics,2.81,Academic Leave,4,Male
+88,Mrs. Jennifer Williams,19,Mathematics,4.97,Graduate,1,Female
+89,Ms. Margaret Johnson,29,Computer Science,2.29,Graduate,6,Female
+90,Mr. Thomas Johnson,17,History,3.62,Expelled,3,Male
+91,Mr. Thomas Taylor,28,Economics,4.16,Graduate,6,Male
+92,Mrs. Barbara Miller,29,Mathematics,4.17,Academic Leave,4,Female
+93,Mr. Richard Jones,26,Philology,3.27,Studying,6,Male
+94,Ms. Mary Johnson,21,Law,2.85,Academic Leave,6,Female
+95,Ms. Linda Williams,27,Physics,3.38,Academic Leave,5,Female
+96,Mrs. Barbara Taylor,22,Medicine,3.01,Academic Leave,1,Female
+97,Miss Margaret Brown,27,Law,3.31,Expelled,3,Female
+98,Mr. Robert Wilson,18,Economics,4.23,Expelled,6,Male
+99,Mr. Michael Garcia,24,Physics,2.49,Expelled,1,Male
+100,Mr. John Wilson,25,Medicine,4.97,Expelled,6,Male
+101,Mr. Michael Taylor,18,Medicine,3.35,Graduate,4,Male
+102,Miss Linda Davis,29,Economics,3.0,Graduate,6,Female
+103,Mr. Joseph Williams,26,Law,3.46,Academic Leave,4,Male
+104,Ms. Mary Wilson,28,Computer Science,2.47,Academic Leave,4,Female
+105,Mr. William Jones,30,Law,2.6,Academic Leave,5,Male
+106,Ms. Dorothy Smith,21,History,2.74,Studying,5,Female
+107,Mr. David Davis,30,Medicine,4.04,Graduate,4,Male
+108,Mr. James Miller,22,Law,4.27,Academic Leave,6,Male
+109,Mr. Richard Williams,20,Law,2.17,Studying,1,Male
+110,Mr. James Brown,19,Economics,4.35,Studying,4,Male
+111,Ms. Susan Brown,21,Medicine,3.07,Academic Leave,5,Female
+112,Mr. John Davis,29,Mathematics,2.74,Academic Leave,3,Male
+113,Mr. Charles Jones,28,Computer Science,2.79,Studying,6,Male
+114,Mrs. Patricia Brown,30,Philology,4.77,Graduate,6,Female
+115,Mr. Richard Taylor,20,Medicine,3.76,Expelled,1,Male
+116,Mr. Richard Davis,26,Mathematics,2.6,Expelled,4,Male
+117,Mr. James Taylor,26,Mathematics,3.47,Studying,1,Male
+118,Miss Maria Garcia,19,Mathematics,2.58,Academic Leave,2,Female
+119,Ms. Jennifer Taylor,20,Medicine,3.77,Graduate,1,Female
+120,Mr. John Davis,27,Computer Science,4.07,Academic Leave,1,Male
+121,Mr. James Johnson,21,Computer Science,2.28,Studying,3,Male
+122,Ms. Patricia Jones,29,Physics,2.89,Academic Leave,5,Female
+123,Mr. John Jones,18,Law,3.42,Academic Leave,1,Male
+124,Mr. Michael Miller,18,Physics,4.56,Expelled,3,Male
+125,Mrs. Patricia Davis,19,Mathematics,2.58,Graduate,5,Female
+126,Mrs. Barbara Taylor,19,Law,2.64,Studying,6,Female
+127,Mr. Charles Wilson,17,Economics,2.42,Graduate,2,Male
+128,Miss Barbara Taylor,27,Law,3.67,Expelled,2,Female
+129,Miss Margaret Wilson,28,Law,4.55,Graduate,5,Female
+130,Mr. Charles Garcia,27,Physics,3.04,Graduate,1,Male
+131,Mr. William Garcia,18,Law,4.89,Graduate,5,Male
+132,Mrs. Susan Wilson,28,Economics,4.02,Graduate,3,Female
+133,Mr. Richard Brown,17,Law,3.68,Expelled,5,Male
+134,Mrs. Linda Garcia,29,Law,3.05,Graduate,6,Female
+135,Miss Margaret Jones,26,History,4.52,Academic Leave,6,Female
+136,Ms. Margaret Brown,18,Medicine,4.35,Graduate,4,Female
+137,Mr. Michael Brown,28,Philology,4.76,Graduate,2,Male
+138,Ms. Margaret Jones,26,History,2.33,Graduate,4,Female
+139,Mrs. Jennifer Brown,30,Physics,3.16,Academic Leave,2,Female
+140,Mr. Charles Smith,27,Physics,3.22,Studying,5,Male
+141,Miss Barbara Smith,29,Computer Science,2.74,Graduate,6,Female
+142,Miss Linda Taylor,29,Economics,2.24,Studying,1,Female
+143,Mr. Thomas Jones,28,History,4.32,Graduate,3,Male
+144,Mrs. Mary Miller,26,Economics,4.46,Graduate,3,Female
+145,Mr. Richard Smith,18,Medicine,3.97,Academic Leave,4,Male
+146,Mrs. Maria Davis,30,History,2.97,Graduate,4,Female
+147,Mr. Joseph Johnson,29,History,3.86,Academic Leave,4,Male
+148,Mr. James Smith,24,Mathematics,4.83,Academic Leave,1,Male
+149,Mr. James Johnson,21,Law,2.22,Graduate,3,Male
+150,Mr. William Miller,27,Computer Science,4.41,Expelled,4,Male
+151,Mr. Charles Davis,28,Philology,3.69,Expelled,5,Male
+152,Mr. Michael Johnson,17,Law,4.12,Academic Leave,3,Male
+153,Ms. Barbara Garcia,30,Philology,2.45,Academic Leave,3,Female
+154,Mr. Richard Smith,21,Economics,2.28,Academic Leave,6,Male
+155,Mr. Richard Miller,28,Medicine,2.46,Expelled,5,Male
+156,Mr. David Davis,27,History,2.05,Studying,2,Male
+157,Mrs. Barbara Johnson,19,Medicine,2.7,Graduate,6,Female
+158,Miss Mary Williams,19,Law,4.0,Expelled,2,Female
+159,Ms. Susan Johnson,17,Physics,2.55,Academic Leave,1,Female
+160,Ms. Linda Johnson,23,Philology,4.83,Expelled,2,Female
+161,Mr. James Garcia,20,Philology,4.08,Studying,6,Male
+162,Mrs. Elizabeth Johnson,29,Law,3.57,Graduate,6,Female
+163,Miss Barbara Brown,24,Computer Science,4.77,Graduate,5,Female
+164,Mr. Richard Wilson,19,Physics,4.91,Academic Leave,6,Male
+165,Mr. Robert Wilson,27,Economics,4.47,Expelled,3,Male
+166,Miss Mary Williams,30,Computer Science,3.42,Studying,6,Female
+167,Mr. Robert Smith,29,Philology,2.55,Expelled,5,Male
+168,Mr. John Miller,18,Law,4.61,Expelled,4,Male
+169,Miss Mary Garcia,27,Computer Science,4.38,Studying,5,Female
+170,Mr. John Davis,30,Computer Science,2.83,Expelled,6,Male
+171,Mr. Joseph Taylor,28,Computer Science,2.23,Expelled,1,Male
+172,Miss Maria Brown,18,Medicine,3.51,Expelled,5,Female
+173,Mr. Charles Williams,27,History,3.47,Graduate,3,Male
+174,Mr. John Williams,26,Physics,3.46,Academic Leave,2,Male
+175,Mrs. Patricia Wilson,30,Medicine,4.91,Graduate,6,Female
+176,Mr. William Wilson,22,Law,3.73,Graduate,2,Male
+177,Mrs. Dorothy Wilson,20,Economics,4.18,Graduate,1,Female
+178,Mr. Michael Williams,23,Physics,3.62,Studying,3,Male
+179,Miss Elizabeth Wilson,18,Law,4.91,Studying,6,Female
+180,Miss Susan Johnson,19,Economics,2.17,Expelled,3,Female
+181,Mrs. Linda Smith,18,Computer Science,3.67,Studying,3,Female
+182,Mrs. Patricia Garcia,30,History,4.17,Studying,2,Female
+183,Miss Barbara Garcia,18,Economics,2.24,Expelled,4,Female
+184,Mrs. Linda Brown,25,History,3.87,Graduate,3,Female
+185,Mr. Michael Williams,27,Economics,4.21,Expelled,3,Male
+186,Mr. Richard Miller,28,Philology,4.36,Studying,6,Male
+187,Miss Elizabeth Brown,20,Physics,2.79,Expelled,4,Female
+188,Mr. William Jones,25,Medicine,3.45,Academic Leave,5,Male
+189,Miss Susan Miller,23,Law,2.26,Expelled,4,Female
+190,Mr. Richard Smith,30,Mathematics,2.02,Expelled,3,Male
+191,Mr. Robert Wilson,24,Physics,2.18,Graduate,1,Male
+192,Mrs. Mary Williams,20,Medicine,3.91,Academic Leave,3,Female
+193,Ms. Mary Brown,23,Philology,2.49,Studying,2,Female
+194,Mr. William Wilson,19,Economics,4.66,Graduate,1,Male
+195,Mr. Joseph Taylor,25,History,3.64,Academic Leave,2,Male
+196,Mr. James Miller,18,Mathematics,2.76,Graduate,1,Male
+197,Miss Patricia Miller,18,Philology,4.58,Academic Leave,5,Female
+198,Mr. Thomas Williams,29,Law,3.31,Graduate,5,Male
+199,Mr. Charles Garcia,28,Mathematics,4.05,Expelled,4,Male
+200,Mr. John Garcia,18,Philology,4.07,Expelled,2,Male
+201,Mr. Thomas Davis,24,Physics,4.52,Expelled,6,Male
+202,Mr. Joseph Garcia,18,History,3.76,Expelled,1,Male
+203,Mr. Michael Davis,21,Mathematics,4.91,Expelled,4,Male
+204,Mr. David Jones,23,Medicine,2.77,Studying,6,Male
+205,Miss Margaret Wilson,25,Computer Science,3.52,Academic Leave,4,Female
+206,Mr. Robert Miller,21,Physics,3.42,Expelled,3,Male
+207,Ms. Patricia Smith,25,Mathematics,2.54,Graduate,2,Female
+208,Mr. Thomas Johnson,27,Economics,3.79,Studying,6,Male
+209,Mrs. Maria Taylor,22,History,3.21,Studying,2,Female
+210,Mr. James Taylor,17,Philology,2.29,Academic Leave,4,Male
+211,Mr. Richard Williams,26,Law,3.43,Expelled,5,Male
+212,Ms. Linda Brown,18,Economics,2.28,Expelled,6,Female
+213,Mr. Joseph Taylor,19,Mathematics,2.98,Academic Leave,5,Male
+214,Mr. Robert Williams,22,Physics,4.66,Academic Leave,5,Male
+215,Miss Jennifer Brown,30,Physics,3.91,Graduate,3,Female
+216,Mr. Robert Taylor,22,Computer Science,3.77,Studying,1,Male
+217,Miss Patricia Taylor,29,Medicine,2.89,Graduate,2,Female
+218,Mr. William Taylor,30,Economics,4.62,Expelled,5,Male
+219,Mr. Thomas Garcia,28,Medicine,3.7,Academic Leave,4,Male
+220,Mr. Robert Smith,22,History,2.75,Studying,5,Male
+221,Mr. Robert Jones,24,Computer Science,4.63,Expelled,1,Male
+222,Mr. Thomas Davis,26,Law,3.33,Academic Leave,6,Male
+223,Mrs. Jennifer Williams,25,Mathematics,4.19,Graduate,5,Female
+224,Ms. Mary Garcia,18,History,2.98,Expelled,5,Female
+225,Mr. Thomas Jones,27,History,3.55,Graduate,2,Male
+226,Mr. William Wilson,29,Mathematics,3.86,Graduate,6,Male
+227,Miss Elizabeth Brown,22,Mathematics,2.0,Expelled,4,Female
+228,Mr. David Johnson,18,Physics,4.02,Expelled,6,Male
+229,Miss Maria Garcia,20,Mathematics,2.54,Academic Leave,6,Female
+230,Mr. Joseph Garcia,18,Medicine,2.72,Academic Leave,1,Male
+231,Mr. Thomas Smith,25,Physics,4.36,Graduate,2,Male
+232,Mr. Thomas Davis,30,Medicine,2.08,Graduate,5,Male
+233,Ms. Barbara Taylor,26,Philology,2.35,Graduate,6,Female
+234,Ms. Patricia Smith,20,Mathematics,2.31,Graduate,4,Female
+235,Miss Jennifer Brown,22,Law,3.06,Expelled,4,Female
+236,Miss Linda Taylor,21,Philology,4.41,Academic Leave,1,Female
+237,Mrs. Elizabeth Garcia,20,Medicine,3.53,Academic Leave,2,Female
+238,Mr. Michael Brown,26,History,2.79,Expelled,2,Male
+239,Mrs. Barbara Brown,17,Medicine,2.71,Expelled,2,Female
+240,Mrs. Maria Garcia,29,Computer Science,4.59,Graduate,6,Female
+241,Mr. Charles Johnson,24,Medicine,3.99,Expelled,3,Male
+242,Mr. William Davis,30,Economics,4.95,Graduate,5,Male
+243,Mr. Michael Brown,20,Computer Science,4.92,Graduate,2,Male
+244,Mr. Joseph Williams,25,Physics,4.67,Graduate,4,Male
+245,Mr. William Williams,25,Computer Science,4.26,Academic Leave,2,Male
+246,Miss Susan Davis,20,Philology,2.29,Academic Leave,2,Female
+247,Ms. Patricia Brown,25,History,3.35,Academic Leave,2,Female
+248,Mrs. Mary Garcia,27,Physics,3.63,Academic Leave,3,Female
+249,Mr. Michael Brown,23,Mathematics,2.89,Graduate,2,Male
+250,Mr. David Miller,22,History,2.57,Expelled,3,Male
+251,Mr. Michael Jones,21,Physics,4.43,Academic Leave,6,Male
+252,Mr. Charles Taylor,17,Physics,2.66,Studying,4,Male
+253,Mrs. Susan Davis,28,Physics,3.81,Expelled,6,Female
+254,Mr. Robert Davis,17,Philology,2.71,Graduate,1,Male
+255,Mr. William Taylor,26,History,3.0,Graduate,2,Male
+256,Mr. John Johnson,21,Philology,3.95,Studying,1,Male
+257,Mr. Joseph Brown,28,Law,2.73,Graduate,4,Male
+258,Mr. Robert Smith,19,Physics,2.03,Studying,5,Male
+259,Mr. Robert Brown,29,Law,3.56,Graduate,3,Male
+260,Mr. Charles Miller,24,Computer Science,3.65,Academic Leave,5,Male
+261,Mr. Robert Davis,28,Medicine,4.33,Graduate,6,Male
+262,Mr. Robert Davis,25,History,4.87,Graduate,4,Male
+263,Mr. Charles Williams,20,Law,4.09,Academic Leave,2,Male
+264,Ms. Jennifer Wilson,28,Medicine,3.83,Expelled,4,Female
+265,Mr. Robert Davis,17,Economics,4.2,Academic Leave,6,Male
+266,Miss Margaret Wilson,28,History,4.05,Academic Leave,4,Female
+267,Mrs. Mary Wilson,17,Medicine,3.75,Expelled,4,Female
+268,Miss Susan Brown,22,Economics,3.38,Studying,5,Female
+269,Miss Elizabeth Davis,30,History,2.17,Expelled,5,Female
+270,Mrs. Dorothy Brown,21,Mathematics,4.71,Expelled,5,Female
+271,Miss Dorothy Brown,25,Law,3.52,Studying,2,Female
+272,Mr. John Miller,19,History,4.66,Studying,6,Male
+273,Mr. William Miller,28,Physics,3.29,Graduate,3,Male
+274,Mr. Thomas Taylor,19,Law,4.64,Graduate,5,Male
+275,Ms. Elizabeth Johnson,27,History,2.28,Graduate,6,Female
+276,Mr. Robert Smith,17,Philology,3.22,Graduate,2,Male
+277,Mrs. Margaret Smith,28,Philology,4.64,Studying,5,Female
+278,Mr. William Smith,17,Medicine,4.68,Studying,3,Male
+279,Mr. John Johnson,24,Physics,3.76,Studying,4,Male
+280,Mr. David Smith,19,Computer Science,2.26,Expelled,1,Male
+281,Mrs. Margaret Jones,20,Philology,3.22,Academic Leave,4,Female
+282,Mr. Richard Jones,25,History,2.52,Expelled,1,Male
+283,Miss Patricia Miller,25,Medicine,4.98,Academic Leave,2,Female
+284,Mr. Robert Wilson,17,Medicine,2.99,Graduate,4,Male
+285,Miss Linda Brown,26,Physics,3.47,Studying,1,Female
+286,Mrs. Patricia Johnson,24,Law,2.48,Academic Leave,2,Female
+287,Miss Susan Williams,17,Physics,2.71,Studying,1,Female
+288,Mr. John Garcia,22,Philology,4.85,Expelled,5,Male
+289,Mr. Joseph Johnson,26,History,4.89,Graduate,2,Male
+290,Ms. Elizabeth Brown,22,Mathematics,4.36,Graduate,6,Female
+291,Mr. Robert Miller,17,Computer Science,4.07,Expelled,6,Male
+292,Mr. Richard Brown,22,Computer Science,3.69,Studying,1,Male
+293,Ms. Barbara Miller,24,Physics,3.67,Graduate,5,Female
+294,Ms. Margaret Jones,26,History,3.9,Academic Leave,2,Female
+295,Mr. James Taylor,25,Physics,4.52,Studying,6,Male
+296,Mr. Robert Smith,22,Physics,4.96,Expelled,5,Male
+297,Miss Jennifer Johnson,22,Philology,4.43,Academic Leave,2,Female
+298,Mr. David Jones,20,History,2.83,Graduate,5,Male
+299,Ms. Maria Smith,18,Medicine,2.6,Graduate,3,Female
+300,Mr. David Taylor,30,Physics,3.96,Expelled,1,Male
+301,Ms. Linda Williams,26,Philology,3.5,Graduate,5,Female
+302,Mr. Michael Williams,19,Philology,4.48,Expelled,6,Male
+303,Miss Susan Johnson,24,Mathematics,3.55,Academic Leave,5,Female
+304,Mrs. Maria Wilson,30,Philology,4.64,Graduate,3,Female
+305,Ms. Linda Brown,28,Philology,4.86,Graduate,4,Female
+306,Mr. James Brown,23,Law,2.24,Academic Leave,6,Male
+307,Mr. Richard Brown,24,Mathematics,2.44,Graduate,4,Male
+308,Mr. Michael Wilson,19,Philology,2.45,Expelled,1,Male
+309,Mr. James Williams,22,History,2.27,Studying,6,Male
+310,Mr. James Jones,30,Computer Science,2.57,Studying,4,Male
+311,Mr. Thomas Brown,18,Computer Science,2.78,Studying,2,Male
+312,Mr. David Williams,24,Law,2.42,Studying,1,Male
+313,Mrs. Margaret Johnson,29,Mathematics,2.21,Academic Leave,6,Female
+314,Mr. Thomas Williams,19,Economics,4.43,Academic Leave,1,Male
+315,Mr. David Wilson,22,Physics,3.64,Expelled,3,Male
+316,Mr. Joseph Smith,30,Law,3.46,Academic Leave,1,Male
+317,Mrs. Margaret Wilson,28,Economics,4.84,Expelled,6,Female
+318,Mrs. Mary Johnson,28,Philology,2.41,Expelled,2,Female
+319,Mr. Robert Smith,30,Computer Science,2.56,Studying,1,Male
+320,Mrs. Barbara Davis,27,Economics,3.5,Studying,1,Female
+321,Mrs. Linda Garcia,29,Philology,3.05,Graduate,2,Female
+322,Mrs. Barbara Wilson,30,Medicine,4.17,Graduate,1,Female
+323,Mr. Charles Smith,17,Mathematics,3.59,Studying,6,Male
+324,Ms. Patricia Jones,27,Philology,2.27,Studying,6,Female
+325,Mr. John Davis,30,Philology,3.5,Expelled,1,Male
+326,Mrs. Mary Taylor,23,Physics,2.66,Studying,5,Female
+327,Mr. Joseph Garcia,28,Medicine,2.61,Academic Leave,5,Male
+328,Mr. Charles Davis,30,History,4.68,Graduate,2,Male
+329,Miss Jennifer Smith,19,Computer Science,3.14,Graduate,3,Female
+330,Mr. Michael Brown,29,Philology,2.3,Studying,3,Male
+331,Mrs. Maria Brown,18,Physics,2.32,Academic Leave,5,Female
+332,Mr. Thomas Smith,20,Law,3.66,Graduate,4,Male
+333,Miss Mary Taylor,21,Mathematics,3.12,Academic Leave,1,Female
+334,Mr. John Brown,30,Economics,2.44,Graduate,2,Male
+335,Mrs. Mary Garcia,18,Computer Science,2.73,Expelled,6,Female
+336,Ms. Elizabeth Jones,19,Medicine,4.88,Studying,6,Female
+337,Mr. Michael Williams,30,Economics,2.28,Academic Leave,2,Male
+338,Mr. Robert Miller,19,Economics,4.41,Studying,1,Male
+339,Mrs. Susan Brown,20,History,4.47,Studying,5,Female
+340,Mr. James Johnson,22,Economics,4.62,Graduate,1,Male
+341,Mr. John Smith,25,Economics,3.96,Graduate,5,Male
+342,Ms. Margaret Smith,21,Medicine,3.22,Studying,2,Female
+343,Miss Margaret Miller,20,Mathematics,3.61,Studying,1,Female
+344,Mrs. Dorothy Jones,21,Economics,3.0,Expelled,4,Female
+345,Mrs. Maria Williams,26,Law,4.27,Studying,5,Female
+346,Mr. Robert Davis,23,History,3.74,Studying,4,Male
+347,Mr. Thomas Wilson,17,History,3.34,Academic Leave,5,Male
+348,Mr. James Taylor,18,Medicine,4.21,Graduate,6,Male
+349,Mrs. Dorothy Garcia,20,Medicine,4.45,Studying,3,Female
+350,Ms. Elizabeth Davis,30,Computer Science,4.75,Expelled,3,Female
+351,Miss Susan Miller,18,Law,3.84,Graduate,5,Female
+352,Miss Dorothy Brown,29,Physics,2.23,Expelled,5,Female
+353,Miss Maria Garcia,30,Philology,3.77,Studying,4,Female
+354,Mr. John Wilson,29,History,3.52,Expelled,4,Male
+355,Mr. Charles Davis,29,Physics,4.77,Studying,6,Male
+356,Mrs. Maria Davis,19,Philology,3.01,Academic Leave,2,Female
+357,Mr. Michael Wilson,20,Physics,4.11,Studying,6,Male
+358,Mrs. Susan Brown,28,Physics,4.11,Studying,1,Female
+359,Ms. Mary Miller,19,Medicine,3.37,Studying,4,Female
+360,Mr. David Smith,30,History,2.4,Studying,1,Male
+361,Mr. Joseph Smith,19,Physics,3.1,Studying,6,Male
+362,Mr. Richard Johnson,25,Computer Science,2.09,Studying,4,Male
+363,Mr. Richard Taylor,29,Computer Science,2.7,Expelled,4,Male
+364,Mrs. Susan Johnson,20,History,4.9,Studying,3,Female
+365,Mr. Richard Smith,17,Medicine,4.43,Academic Leave,1,Male
+366,Mr. Charles Davis,26,Law,3.3,Graduate,5,Male
+367,Miss Margaret Johnson,29,History,4.59,Expelled,6,Female
+368,Ms. Patricia Smith,24,Mathematics,3.53,Academic Leave,5,Female
+369,Mr. Robert Taylor,27,Computer Science,2.21,Academic Leave,4,Male
+370,Mr. Robert Williams,24,Mathematics,2.73,Studying,4,Male
+371,Miss Linda Johnson,25,Computer Science,4.18,Studying,6,Female
+372,Mr. James Taylor,20,Physics,2.4,Expelled,1,Male
+373,Mrs. Jennifer Williams,21,Mathematics,3.17,Studying,1,Female
+374,Mr. John Miller,29,Law,4.3,Studying,2,Male
+375,Ms. Elizabeth Wilson,30,Philology,3.44,Expelled,6,Female
+376,Mr. Joseph Johnson,26,Mathematics,3.88,Expelled,6,Male
+377,Mrs. Barbara Garcia,26,Physics,3.69,Academic Leave,4,Female
+378,Ms. Barbara Taylor,21,Mathematics,4.92,Studying,3,Female
+379,Ms. Linda Wilson,20,Economics,4.02,Expelled,3,Female
+380,Miss Barbara Brown,26,History,4.94,Academic Leave,1,Female
+381,Mr. Michael Smith,30,Philology,2.23,Graduate,3,Male
+382,Mr. John Miller,22,Philology,4.79,Studying,4,Male
+383,Mr. Michael Wilson,20,Physics,3.39,Studying,1,Male
+384,Mr. Michael Brown,18,Physics,4.83,Academic Leave,5,Male
+385,Mr. Michael Taylor,23,Physics,2.02,Studying,4,Male
+386,Miss Elizabeth Smith,29,Economics,4.92,Academic Leave,5,Female
+387,Ms. Barbara Smith,28,Medicine,2.17,Studying,4,Female
+388,Miss Mary Davis,26,Computer Science,4.08,Studying,1,Female
+389,Miss Susan Taylor,18,History,2.55,Expelled,1,Female
+390,Miss Mary Garcia,19,Economics,3.47,Studying,3,Female
+391,Ms. Elizabeth Smith,21,Medicine,4.61,Expelled,3,Female
+392,Miss Susan Jones,17,Computer Science,2.82,Academic Leave,5,Female
+393,Mrs. Margaret Williams,27,Medicine,2.96,Academic Leave,3,Female
+394,Mr. William Brown,27,Computer Science,4.45,Academic Leave,3,Male
+395,Miss Susan Brown,29,Economics,2.15,Expelled,1,Female
+396,Mr. Robert Davis,22,History,3.26,Expelled,2,Male
+397,Mr. David Wilson,27,Medicine,4.62,Studying,2,Male
+398,Miss Maria Jones,28,Philology,4.38,Studying,1,Female
+399,Ms. Elizabeth Jones,19,Philology,2.06,Graduate,4,Female
+400,Mr. John Davis,19,Medicine,3.76,Academic Leave,1,Male
+401,Mr. David Jones,26,Medicine,3.24,Studying,3,Male
+402,Ms. Susan Smith,25,Computer Science,4.02,Studying,1,Female
+403,Mrs. Jennifer Smith,27,Physics,3.23,Graduate,4,Female
+404,Mr. John Wilson,19,Physics,2.14,Expelled,3,Male
+405,Mr. David Williams,20,Philology,2.25,Graduate,3,Male
+406,Mrs. Elizabeth Williams,21,History,3.91,Graduate,1,Female
+407,Mrs. Jennifer Williams,29,Mathematics,2.97,Studying,3,Female
+408,Mr. Charles Wilson,29,Computer Science,2.22,Graduate,1,Male
+409,Mrs. Patricia Wilson,29,Philology,3.65,Studying,2,Female
+410,Miss Jennifer Garcia,24,Computer Science,3.34,Academic Leave,2,Female
+411,Mrs. Susan Miller,26,Medicine,3.24,Graduate,6,Female
+412,Mr. Joseph Johnson,18,Law,2.86,Academic Leave,3,Male
+413,Mr. David Jones,29,Medicine,2.31,Expelled,6,Male
+414,Mr. David Johnson,30,Mathematics,4.4,Graduate,1,Male
+415,Miss Susan Wilson,26,Medicine,3.03,Academic Leave,3,Female
+416,Mr. Richard Wilson,27,Computer Science,4.05,Academic Leave,5,Male
+417,Mr. William Taylor,25,Law,2.5,Graduate,2,Male
+418,Mr. Michael Smith,22,Law,4.31,Expelled,4,Male
+419,Mrs. Maria Garcia,26,Computer Science,4.27,Studying,6,Female
+420,Mr. Joseph Taylor,25,Physics,4.5,Expelled,6,Male
+421,Ms. Jennifer Johnson,21,Philology,4.1,Studying,2,Female
+422,Mrs. Susan Davis,28,Medicine,2.94,Academic Leave,2,Female
+423,Mr. John Smith,20,History,4.6,Graduate,3,Male
+424,Mr. Robert Taylor,22,Medicine,3.7,Graduate,1,Male
+425,Mr. David Brown,27,Mathematics,2.9,Expelled,5,Male
+426,Mrs. Barbara Davis,19,History,3.97,Graduate,6,Female
+427,Mr. Charles Garcia,22,Philology,3.16,Expelled,3,Male
+428,Ms. Dorothy Smith,30,Mathematics,4.19,Academic Leave,6,Female
+429,Ms. Jennifer Taylor,22,Economics,2.05,Academic Leave,1,Female
+430,Mr. Thomas Jones,20,Law,2.69,Studying,3,Male
+431,Miss Jennifer Davis,27,Medicine,4.46,Graduate,6,Female
+432,Ms. Mary Garcia,22,Physics,4.16,Academic Leave,6,Female
+433,Ms. Mary Jones,21,Physics,3.31,Expelled,5,Female
+434,Mr. David Garcia,30,Economics,2.82,Expelled,4,Male
+435,Miss Elizabeth Miller,22,Mathematics,2.53,Academic Leave,6,Female
+436,Mrs. Barbara Garcia,25,Physics,2.66,Expelled,3,Female
+437,Miss Maria Williams,18,Mathematics,2.43,Academic Leave,1,Female
+438,Mr. John Smith,19,Economics,2.18,Graduate,2,Male
+439,Ms. Elizabeth Davis,17,Computer Science,3.05,Expelled,6,Female
+440,Mr. Joseph Williams,22,History,2.07,Expelled,2,Male
+441,Ms. Jennifer Jones,20,Philology,3.78,Studying,6,Female
+442,Ms. Barbara Miller,28,Philology,4.19,Expelled,3,Female
+443,Mr. James Johnson,19,Mathematics,4.69,Graduate,1,Male
+444,Mr. Joseph Brown,20,Philology,3.47,Graduate,5,Male
+445,Ms. Jennifer Wilson,24,Philology,4.5,Studying,3,Female
+446,Mrs. Linda Davis,22,Physics,3.19,Expelled,1,Female
+447,Mrs. Jennifer Taylor,23,Medicine,2.65,Graduate,3,Female
+448,Ms. Jennifer Brown,17,Mathematics,4.01,Studying,5,Female
+449,Mr. James Miller,20,History,4.49,Graduate,4,Male
+450,Mr. Charles Garcia,23,Philology,3.45,Graduate,6,Male
+451,Miss Margaret Davis,17,Economics,4.88,Graduate,3,Female
+452,Ms. Barbara Taylor,20,Computer Science,4.32,Academic Leave,2,Female
+453,Mrs. Barbara Davis,27,Physics,4.3,Studying,5,Female
+454,Mr. David Miller,23,History,4.58,Expelled,5,Male
+455,Miss Margaret Johnson,21,Philology,4.57,Academic Leave,6,Female
+456,Miss Maria Jones,23,Medicine,3.24,Studying,6,Female
+457,Mr. Charles Taylor,27,Medicine,3.51,Studying,2,Male
+458,Miss Margaret Taylor,23,Medicine,4.45,Expelled,4,Female
+459,Miss Susan Johnson,21,Mathematics,3.01,Graduate,1,Female
+460,Mrs. Maria Davis,20,Physics,4.92,Expelled,2,Female
+461,Ms. Margaret Jones,21,Law,3.31,Expelled,5,Female
+462,Mr. Joseph Wilson,30,Philology,3.63,Graduate,4,Male
+463,Mrs. Barbara Jones,23,Law,2.1,Expelled,1,Female
+464,Ms. Patricia Williams,30,Law,3.83,Academic Leave,5,Female
+465,Mr. John Taylor,17,Economics,2.05,Studying,4,Male
+466,Mrs. Susan Davis,20,Mathematics,2.16,Expelled,4,Female
+467,Mrs. Dorothy Miller,29,Economics,4.54,Academic Leave,6,Female
+468,Mr. James Williams,21,Mathematics,2.4,Expelled,5,Male
+469,Miss Patricia Johnson,21,Philology,2.33,Graduate,3,Female
+470,Mrs. Linda Brown,18,Medicine,2.86,Expelled,4,Female
+471,Mrs. Susan Smith,25,Economics,2.12,Expelled,5,Female
+472,Mr. James Johnson,17,Philology,2.35,Academic Leave,5,Male
+473,Mr. Robert Jones,22,Philology,2.02,Expelled,2,Male
+474,Mr. Charles Williams,28,History,3.25,Studying,6,Male
+475,Mr. Robert Johnson,30,Economics,3.66,Graduate,4,Male
+476,Miss Dorothy Davis,17,Mathematics,3.02,Academic Leave,2,Female
+477,Miss Patricia Wilson,28,Law,2.42,Graduate,2,Female
+478,Mr. Robert Smith,21,Physics,2.35,Studying,1,Male
+479,Mr. Richard Jones,28,Computer Science,4.1,Studying,5,Male
+480,Mrs. Patricia Brown,22,Medicine,4.37,Graduate,1,Female
+481,Mr. Charles Johnson,30,Mathematics,2.13,Graduate,4,Male
+482,Miss Dorothy Wilson,26,Physics,2.02,Graduate,5,Female
+483,Mrs. Susan Smith,27,History,3.58,Graduate,5,Female
+484,Ms. Margaret Smith,24,Medicine,2.84,Studying,1,Female
+485,Mr. Robert Wilson,24,Medicine,2.28,Expelled,6,Male
+486,Miss Margaret Miller,28,Mathematics,2.2,Studying,3,Female
+487,Mr. William Taylor,28,History,3.07,Expelled,3,Male
+488,Mr. William Williams,23,Physics,4.48,Studying,4,Male
+489,Mr. David Miller,29,History,4.9,Studying,3,Male
+490,Mrs. Patricia Johnson,30,Law,3.85,Studying,6,Female
+491,Mrs. Barbara Garcia,25,Philology,2.3,Academic Leave,3,Female
+492,Mr. Michael Garcia,17,Mathematics,2.46,Expelled,4,Male
+493,Mr. Robert Taylor,22,Law,4.42,Studying,6,Male
+494,Mr. Joseph Miller,24,Economics,2.85,Expelled,5,Male
+495,Mr. Michael Taylor,25,Computer Science,3.33,Academic Leave,2,Male
+496,Mr. Thomas Miller,27,Computer Science,2.77,Academic Leave,6,Male
+497,Mr. David Brown,19,Mathematics,3.68,Academic Leave,5,Male
+498,Mrs. Susan Williams,20,Economics,3.38,Studying,5,Female
+499,Mr. William Brown,28,Computer Science,4.64,Academic Leave,5,Male
+500,Mr. Richard Wilson,19,Philology,4.37,Studying,4,Male
+501,Mr. William Brown,29,Economics,4.19,Expelled,3,Male
+502,Miss Susan Miller,26,Economics,2.07,Studying,6,Female
+503,Miss Barbara Wilson,20,Economics,4.33,Graduate,1,Female
+504,Mrs. Barbara Smith,17,History,3.79,Expelled,4,Female
+505,Mr. William Smith,26,Computer Science,3.19,Graduate,4,Male
+506,Mr. Richard Williams,25,Philology,4.58,Expelled,2,Male
+507,Mr. David Garcia,29,Philology,2.95,Studying,3,Male
+508,Mr. Robert Johnson,21,Computer Science,2.24,Academic Leave,1,Male
+509,Mr. David Davis,29,Physics,2.93,Graduate,2,Male
+510,Mrs. Jennifer Taylor,29,Economics,4.25,Expelled,1,Female
+511,Mrs. Maria Taylor,28,Physics,2.42,Academic Leave,2,Female
+512,Mr. Joseph Brown,28,Medicine,4.01,Studying,5,Male
+513,Ms. Barbara Davis,25,History,4.48,Studying,3,Female
+514,Ms. Patricia Miller,29,Medicine,2.77,Academic Leave,5,Female
+515,Mrs. Dorothy Davis,25,Mathematics,3.85,Graduate,1,Female
+516,Ms. Maria Williams,20,Computer Science,3.14,Expelled,4,Female
+517,Miss Mary Brown,18,Medicine,2.87,Studying,4,Female
+518,Mr. Michael Wilson,22,Computer Science,4.05,Graduate,5,Male
+519,Mr. Michael Davis,24,Economics,4.02,Graduate,3,Male
+520,Ms. Jennifer Miller,18,Medicine,3.16,Academic Leave,2,Female
+521,Ms. Margaret Miller,28,Economics,2.14,Graduate,1,Female
+522,Mr. James Garcia,28,History,2.15,Graduate,1,Male
+523,Miss Maria Miller,26,Mathematics,2.3,Academic Leave,3,Female
+524,Ms. Linda Williams,22,Computer Science,3.38,Studying,1,Female
+525,Mrs. Elizabeth Taylor,19,Medicine,3.73,Studying,2,Female
+526,Mrs. Margaret Taylor,19,Medicine,4.79,Graduate,4,Female
+527,Mr. Robert Johnson,18,Law,2.32,Expelled,4,Male
+528,Ms. Jennifer Taylor,17,Mathematics,3.85,Academic Leave,4,Female
+529,Mr. William Smith,29,Computer Science,4.47,Studying,4,Male
+530,Miss Patricia Garcia,30,Medicine,2.95,Graduate,3,Female
+531,Mrs. Jennifer Miller,30,Economics,3.85,Studying,2,Female
+532,Mr. Robert Jones,27,Medicine,3.86,Studying,3,Male
+533,Mr. Joseph Johnson,21,Physics,4.22,Studying,6,Male
+534,Mr. Joseph Wilson,17,Mathematics,2.32,Graduate,2,Male
+535,Mr. William Taylor,23,Physics,3.75,Studying,1,Male
+536,Miss Linda Taylor,25,Law,2.73,Graduate,6,Female
+537,Mr. Michael Smith,27,Law,4.33,Academic Leave,4,Male
+538,Miss Mary Brown,25,Law,2.82,Expelled,1,Female
+539,Miss Linda Miller,23,Medicine,3.35,Expelled,5,Female
+540,Mr. Thomas Brown,22,Philology,3.82,Graduate,1,Male
+541,Ms. Margaret Taylor,28,Mathematics,3.58,Studying,3,Female
+542,Ms. Maria Taylor,29,Computer Science,3.3,Academic Leave,4,Female
+543,Mr. Michael Smith,27,Computer Science,3.84,Graduate,5,Male
+544,Mr. Robert Jones,18,History,4.49,Academic Leave,3,Male
+545,Ms. Dorothy Miller,26,Mathematics,2.97,Academic Leave,3,Female
+546,Mr. Joseph Garcia,23,Economics,2.18,Studying,1,Male
+547,Mrs. Mary Smith,27,Law,2.87,Academic Leave,1,Female
+548,Miss Patricia Brown,23,Philology,4.84,Studying,2,Female
+549,Mr. Thomas Taylor,19,Law,2.49,Graduate,4,Male
+550,Mr. William Brown,28,Physics,3.96,Graduate,5,Male
+551,Ms. Barbara Davis,22,Economics,2.94,Academic Leave,6,Female
+552,Mr. Michael Jones,30,Computer Science,4.3,Graduate,1,Male
+553,Mr. James Taylor,20,History,2.65,Expelled,3,Male
+554,Mrs. Margaret Jones,28,Computer Science,3.4,Studying,1,Female
+555,Mrs. Elizabeth Johnson,20,Computer Science,3.65,Studying,3,Female
+556,Mr. Robert Taylor,23,Physics,4.1,Graduate,4,Male
+557,Mr. Joseph Williams,21,Law,3.6,Studying,4,Male
+558,Mr. Thomas Davis,20,Medicine,2.72,Studying,2,Male
+559,Mr. Michael Wilson,22,Computer Science,4.45,Expelled,2,Male
+560,Mrs. Mary Smith,23,History,2.75,Studying,1,Female
+561,Ms. Barbara Miller,22,Law,2.16,Academic Leave,2,Female
+562,Ms. Patricia Garcia,18,Physics,2.72,Studying,3,Female
+563,Miss Barbara Brown,22,History,2.77,Academic Leave,1,Female
+564,Mr. William Brown,28,Mathematics,4.5,Academic Leave,3,Male
+565,Mrs. Elizabeth Davis,20,Law,4.25,Graduate,5,Female
+566,Mr. David Williams,17,Medicine,2.53,Expelled,4,Male
+567,Mr. Michael Brown,20,Medicine,4.97,Academic Leave,5,Male
+568,Ms. Linda Davis,22,Physics,3.04,Expelled,5,Female
+569,Miss Mary Davis,19,History,4.26,Academic Leave,3,Female
+570,Miss Elizabeth Brown,26,Computer Science,2.4,Expelled,2,Female
+571,Mr. Joseph Davis,29,Philology,4.61,Studying,1,Male
+572,Mr. David Davis,20,Economics,3.31,Studying,3,Male
+573,Mr. John Davis,17,History,2.66,Expelled,4,Male
+574,Miss Patricia Jones,30,Philology,3.29,Studying,3,Female
+575,Mr. James Johnson,18,Philology,3.5,Expelled,6,Male
+576,Mr. Thomas Garcia,27,Physics,3.78,Academic Leave,4,Male
+577,Mr. John Williams,18,Mathematics,3.66,Studying,1,Male
+578,Mr. William Wilson,26,Mathematics,3.07,Studying,2,Male
+579,Mr. Michael Brown,28,Philology,3.58,Studying,2,Male
+580,Mr. William Williams,21,Medicine,2.55,Academic Leave,3,Male
+581,Mrs. Jennifer Garcia,21,Philology,3.17,Academic Leave,3,Female
+582,Miss Margaret Wilson,23,Medicine,2.98,Studying,5,Female
+583,Mr. William Wilson,18,Medicine,3.7,Expelled,6,Male
+584,Mrs. Maria Miller,25,Economics,2.14,Graduate,4,Female
+585,Mr. Michael Garcia,25,Physics,4.04,Studying,4,Male
+586,Mr. Robert Miller,28,Law,3.62,Academic Leave,3,Male
+587,Miss Linda Jones,29,Medicine,3.22,Graduate,6,Female
+588,Ms. Linda Miller,19,Philology,2.99,Studying,2,Female
+589,Miss Susan Wilson,21,Law,4.8,Academic Leave,1,Female
+590,Ms. Patricia Miller,21,Economics,3.79,Studying,1,Female
+591,Ms. Linda Taylor,30,Medicine,4.15,Academic Leave,5,Female
+592,Mrs. Jennifer Wilson,22,Economics,2.61,Expelled,1,Female
+593,Mr. Robert Wilson,28,Law,4.19,Expelled,2,Male
+594,Ms. Elizabeth Jones,22,Philology,2.3,Studying,3,Female
+595,Mr. Thomas Davis,20,History,4.73,Studying,3,Male
+596,Mr. Joseph Brown,25,Physics,4.79,Graduate,1,Male
+597,Ms. Barbara Wilson,21,Medicine,4.24,Academic Leave,6,Female
+598,Mr. Richard Smith,27,Law,4.54,Academic Leave,3,Male
+599,Miss Barbara Wilson,30,Mathematics,2.2,Expelled,5,Female
+600,Ms. Barbara Davis,25,Economics,3.71,Expelled,3,Female
+601,Mrs. Elizabeth Miller,23,Computer Science,3.9,Expelled,1,Female
+602,Mr. James Wilson,25,Law,3.01,Expelled,3,Male
+603,Mrs. Barbara Brown,29,Economics,3.33,Graduate,1,Female
+604,Mrs. Linda Taylor,17,Economics,4.68,Studying,6,Female
+605,Miss Linda Davis,25,Computer Science,3.87,Graduate,1,Female
+606,Mr. James Davis,23,History,4.7,Academic Leave,6,Male
+607,Ms. Mary Garcia,17,Philology,4.06,Expelled,3,Female
+608,Mr. John Johnson,18,Philology,4.13,Studying,1,Male
+609,Mrs. Patricia Taylor,18,Law,4.83,Expelled,5,Female
+610,Ms. Barbara Johnson,26,History,2.71,Studying,4,Female
+611,Mr. David Wilson,21,Medicine,2.73,Graduate,3,Male
+612,Mr. Michael Smith,28,Economics,4.25,Expelled,1,Male
+613,Ms. Mary Taylor,29,Physics,4.11,Academic Leave,2,Female
+614,Mr. William Johnson,24,History,4.27,Graduate,1,Male
+615,Miss Linda Davis,27,Medicine,3.73,Graduate,5,Female
+616,Mr. Richard Williams,23,Mathematics,3.03,Studying,5,Male
+617,Ms. Susan Davis,18,Philology,3.28,Academic Leave,5,Female
+618,Ms. Maria Brown,25,Mathematics,4.03,Academic Leave,4,Female
+619,Ms. Mary Williams,24,Mathematics,3.02,Expelled,2,Female
+620,Miss Linda Garcia,20,Economics,2.02,Academic Leave,1,Female
+621,Mr. James Taylor,30,History,3.7,Academic Leave,4,Male
+622,Mrs. Patricia Jones,21,Philology,3.19,Graduate,5,Female
+623,Ms. Patricia Miller,27,Economics,2.5,Expelled,4,Female
+624,Mr. Robert Garcia,29,Law,3.56,Academic Leave,4,Male
+625,Mr. Michael Jones,20,Computer Science,4.51,Expelled,1,Male
+626,Mr. William Smith,21,Medicine,4.89,Graduate,5,Male
+627,Mr. John Miller,18,Mathematics,4.78,Expelled,2,Male
+628,Mr. Joseph Wilson,29,Physics,3.12,Academic Leave,4,Male
+629,Mr. Robert Taylor,30,Mathematics,2.28,Studying,1,Male
+630,Mrs. Patricia Miller,29,History,3.49,Expelled,2,Female
+631,Mr. John Brown,22,Philology,2.07,Studying,3,Male
+632,Mr. John Miller,18,Mathematics,4.62,Academic Leave,5,Male
+633,Ms. Mary Jones,30,Medicine,3.18,Graduate,6,Female
+634,Ms. Elizabeth Taylor,18,Physics,2.02,Graduate,3,Female
+635,Miss Patricia Smith,27,History,4.86,Graduate,1,Female
+636,Mr. Richard Miller,28,Philology,3.11,Graduate,1,Male
+637,Mrs. Susan Davis,25,Mathematics,2.2,Studying,2,Female
+638,Miss Maria Johnson,17,Mathematics,3.09,Academic Leave,4,Female
+639,Miss Dorothy Jones,21,History,4.15,Studying,3,Female
+640,Ms. Patricia Miller,24,Medicine,2.18,Graduate,4,Female
+641,Mr. Robert Miller,30,Computer Science,4.64,Academic Leave,4,Male
+642,Mr. John Smith,22,Economics,2.87,Academic Leave,5,Male
+643,Ms. Maria Johnson,23,Philology,2.52,Expelled,2,Female
+644,Mr. William Johnson,27,Philology,4.81,Graduate,2,Male
+645,Mrs. Maria Garcia,27,Computer Science,2.89,Studying,2,Female
+646,Mr. Joseph Wilson,23,Economics,2.08,Graduate,6,Male
+647,Mr. Michael Taylor,18,Computer Science,3.09,Studying,1,Male
+648,Ms. Margaret Taylor,19,Medicine,2.5,Graduate,2,Female
+649,Mr. Michael Taylor,25,Mathematics,2.16,Expelled,2,Male
+650,Mr. John Miller,28,Physics,3.82,Graduate,5,Male
+651,Miss Susan Johnson,22,Medicine,4.22,Academic Leave,3,Female
+652,Mr. John Brown,19,Computer Science,4.61,Expelled,2,Male
+653,Mr. Richard Davis,27,Economics,4.39,Graduate,3,Male
+654,Mr. James Brown,19,Physics,4.4,Graduate,3,Male
+655,Mr. William Miller,21,History,3.65,Graduate,6,Male
+656,Ms. Patricia Garcia,23,Law,2.99,Graduate,4,Female
+657,Miss Barbara Johnson,20,History,2.08,Graduate,2,Female
+658,Ms. Mary Wilson,18,History,3.29,Academic Leave,1,Female
+659,Miss Linda Miller,19,History,3.61,Studying,6,Female
+660,Ms. Susan Jones,20,Physics,4.94,Academic Leave,5,Female
+661,Ms. Barbara Williams,21,Philology,3.11,Expelled,4,Female
+662,Miss Linda Brown,30,Computer Science,4.54,Studying,4,Female
+663,Mr. Michael Williams,20,Computer Science,4.19,Graduate,3,Male
+664,Mrs. Elizabeth Miller,28,Physics,3.25,Expelled,4,Female
+665,Mr. William Williams,30,Economics,3.12,Expelled,3,Male
+666,Ms. Susan Garcia,25,Computer Science,3.22,Academic Leave,2,Female
+667,Ms. Dorothy Jones,17,Mathematics,3.6,Graduate,2,Female
+668,Ms. Maria Wilson,29,Mathematics,3.67,Expelled,3,Female
+669,Mrs. Patricia Brown,19,Computer Science,4.61,Studying,4,Female
+670,Mr. Charles Williams,28,Philology,2.84,Academic Leave,2,Male
+671,Mr. Robert Davis,27,Philology,3.89,Academic Leave,1,Male
+672,Mr. Joseph Miller,25,Philology,3.52,Expelled,5,Male
+673,Mr. John Jones,30,Medicine,4.18,Studying,1,Male
+674,Miss Maria Garcia,17,Physics,2.44,Expelled,1,Female
+675,Mr. Joseph Smith,21,History,3.79,Expelled,6,Male
+676,Mr. Joseph Williams,25,Computer Science,3.38,Studying,2,Male
+677,Mr. Joseph Garcia,28,Computer Science,3.21,Studying,2,Male
+678,Ms. Maria Johnson,20,History,4.72,Expelled,4,Female
+679,Mr. Charles Taylor,20,History,3.0,Graduate,2,Male
+680,Ms. Jennifer Davis,23,Physics,4.96,Academic Leave,4,Female
+681,Mr. Thomas Garcia,17,History,2.84,Expelled,4,Male
+682,Ms. Mary Wilson,30,Computer Science,2.91,Studying,4,Female
+683,Mr. John Davis,22,Law,2.33,Graduate,6,Male
+684,Miss Margaret Taylor,19,Philology,3.37,Studying,6,Female
+685,Mr. Michael Garcia,23,Economics,3.09,Expelled,1,Male
+686,Mr. Richard Garcia,28,History,4.68,Studying,6,Male
+687,Mr. Thomas Johnson,26,Philology,3.68,Expelled,2,Male
+688,Ms. Dorothy Williams,26,Economics,2.22,Studying,1,Female
+689,Ms. Linda Miller,22,Computer Science,4.1,Studying,3,Female
+690,Miss Maria Johnson,17,Computer Science,2.23,Expelled,4,Female
+691,Mr. William Williams,26,Mathematics,2.65,Studying,4,Male
+692,Miss Elizabeth Brown,17,Law,3.18,Graduate,2,Female
+693,Mr. James Wilson,24,Physics,3.13,Graduate,3,Male
+694,Mr. Richard Garcia,22,History,4.45,Studying,2,Male
+695,Miss Barbara Davis,27,Physics,2.22,Studying,3,Female
+696,Mr. Richard Davis,26,Law,2.51,Graduate,1,Male
+697,Mr. John Smith,30,Computer Science,3.38,Expelled,2,Male
+698,Mr. John Davis,23,Physics,3.88,Graduate,2,Male
+699,Mr. Joseph Williams,28,Economics,4.43,Expelled,1,Male
+700,Miss Margaret Jones,26,Medicine,4.26,Graduate,6,Female
+701,Mr. John Davis,19,Physics,4.98,Expelled,3,Male
+702,Mr. Richard Taylor,19,Economics,4.53,Graduate,6,Male
+703,Ms. Margaret Jones,24,Mathematics,4.33,Graduate,5,Female
+704,Mrs. Margaret Williams,28,Computer Science,4.53,Academic Leave,5,Female
+705,Mrs. Maria Miller,17,Philology,2.54,Expelled,3,Female
+706,Mrs. Maria Johnson,26,Mathematics,2.93,Graduate,2,Female
+707,Mr. Thomas Miller,20,Computer Science,2.08,Academic Leave,3,Male
+708,Miss Jennifer Johnson,28,Economics,4.22,Graduate,5,Female
+709,Mr. Robert Miller,29,Law,3.55,Studying,2,Male
+710,Mrs. Mary Smith,18,Medicine,3.67,Expelled,6,Female
+711,Mrs. Patricia Williams,22,History,4.49,Graduate,2,Female
+712,Miss Dorothy Wilson,24,Physics,2.68,Expelled,3,Female
+713,Mrs. Barbara Wilson,22,Law,2.02,Expelled,3,Female
+714,Ms. Barbara Johnson,19,Computer Science,3.34,Expelled,3,Female
+715,Mr. John Jones,25,Law,2.23,Academic Leave,3,Male
+716,Mrs. Linda Wilson,28,Philology,3.02,Academic Leave,3,Female
+717,Mr. William Wilson,18,Law,3.38,Expelled,1,Male
+718,Mr. Robert Wilson,18,Physics,3.96,Graduate,1,Male
+719,Mr. Joseph Wilson,27,Economics,2.66,Expelled,5,Male
+720,Mr. David Garcia,21,History,2.5,Academic Leave,4,Male
+721,Mr. Robert Taylor,28,Physics,2.88,Studying,2,Male
+722,Miss Elizabeth Brown,17,Computer Science,3.16,Academic Leave,5,Female
+723,Mr. Richard Wilson,18,Economics,4.45,Studying,1,Male
+724,Mrs. Margaret Wilson,20,Mathematics,4.57,Graduate,3,Female
+725,Mr. Michael Jones,18,Medicine,2.23,Graduate,2,Male
+726,Mr. Joseph Smith,17,Medicine,4.87,Expelled,1,Male
+727,Miss Dorothy Williams,29,Computer Science,2.95,Studying,4,Female
+728,Mr. John Taylor,22,Medicine,2.03,Expelled,1,Male
+729,Ms. Mary Williams,20,Mathematics,3.7,Studying,3,Female
+730,Mr. Joseph Smith,19,Mathematics,3.61,Expelled,3,Male
+731,Mrs. Dorothy Brown,20,Philology,4.8,Graduate,1,Female
+732,Mr. Michael Davis,19,Mathematics,4.78,Graduate,6,Male
+733,Mr. John Wilson,21,Law,4.06,Graduate,2,Male
+734,Ms. Mary Garcia,29,Law,2.29,Studying,2,Female
+735,Mr. Michael Johnson,17,Economics,2.1,Academic Leave,4,Male
+736,Miss Mary Jones,30,Economics,2.67,Graduate,4,Female
+737,Ms. Dorothy Miller,27,Physics,4.02,Graduate,3,Female
+738,Miss Barbara Garcia,21,Law,4.72,Graduate,5,Female
+739,Miss Elizabeth Davis,25,Mathematics,3.98,Expelled,4,Female
+740,Mr. John Taylor,29,Mathematics,2.75,Expelled,2,Male
+741,Mr. Charles Wilson,26,Medicine,4.91,Graduate,6,Male
+742,Mrs. Barbara Wilson,27,Mathematics,2.81,Graduate,1,Female
+743,Mr. Robert Smith,20,Medicine,4.24,Graduate,2,Male
+744,Ms. Barbara Smith,20,Law,4.33,Graduate,6,Female
+745,Mr. Joseph Davis,22,Medicine,2.86,Academic Leave,2,Male
+746,Miss Elizabeth Jones,30,Mathematics,4.92,Academic Leave,5,Female
+747,Mr. David Wilson,23,Computer Science,2.55,Academic Leave,5,Male
+748,Mr. James Taylor,29,Physics,2.55,Expelled,2,Male
+749,Ms. Barbara Wilson,29,Mathematics,4.49,Expelled,2,Female
+750,Mr. David Smith,26,Law,4.4,Expelled,1,Male
+751,Mr. David Johnson,25,Economics,4.32,Studying,1,Male
+752,Miss Elizabeth Taylor,24,History,3.35,Academic Leave,3,Female
+753,Mr. Charles Davis,19,Economics,2.59,Academic Leave,1,Male
+754,Mr. David Johnson,27,Medicine,4.62,Academic Leave,4,Male
+755,Mrs. Dorothy Brown,27,Law,4.57,Expelled,3,Female
+756,Miss Maria Miller,29,Law,2.45,Academic Leave,3,Female
+757,Mr. James Davis,24,Philology,4.75,Studying,3,Male
+758,Mr. Michael Brown,26,Medicine,3.14,Studying,5,Male
+759,Mr. John Jones,24,Economics,4.78,Expelled,3,Male
+760,Mr. William Smith,18,History,3.41,Graduate,1,Male
+761,Ms. Susan Miller,30,History,4.35,Graduate,2,Female
+762,Ms. Patricia Garcia,18,Physics,4.51,Academic Leave,1,Female
+763,Mrs. Elizabeth Johnson,27,Medicine,2.17,Graduate,5,Female
+764,Miss Patricia Davis,24,Medicine,4.74,Studying,4,Female
+765,Mr. James Jones,28,Physics,4.09,Academic Leave,4,Male
+766,Mr. John Taylor,28,Law,2.8,Studying,4,Male
+767,Mrs. Jennifer Taylor,23,Medicine,3.73,Academic Leave,2,Female
+768,Ms. Mary Smith,21,Physics,4.18,Graduate,2,Female
+769,Mrs. Maria Wilson,17,Medicine,2.83,Graduate,6,Female
+770,Miss Margaret Miller,19,Economics,2.17,Academic Leave,6,Female
+771,Mr. William Miller,21,Medicine,3.44,Graduate,4,Male
+772,Mr. Richard Davis,28,Mathematics,3.55,Studying,3,Male
+773,Mr. Charles Taylor,27,Law,3.58,Graduate,4,Male
+774,Ms. Jennifer Williams,19,Philology,4.47,Graduate,3,Female
+775,Mrs. Maria Taylor,29,Philology,4.7,Expelled,3,Female
+776,Miss Elizabeth Johnson,17,History,4.24,Studying,2,Female
+777,Mrs. Barbara Johnson,22,History,2.33,Expelled,3,Female
+778,Mrs. Jennifer Taylor,20,Philology,3.39,Academic Leave,5,Female
+779,Mr. Joseph Brown,22,History,2.39,Academic Leave,3,Male
+780,Ms. Elizabeth Jones,21,Computer Science,3.25,Expelled,6,Female
+781,Mr. John Wilson,23,Economics,2.04,Studying,4,Male
+782,Mr. Robert Williams,23,History,2.28,Studying,6,Male
+783,Ms. Linda Smith,22,History,4.76,Academic Leave,4,Female
+784,Mr. John Taylor,25,Economics,2.49,Expelled,4,Male
+785,Mr. Joseph Johnson,30,Computer Science,2.13,Studying,4,Male
+786,Mr. James Smith,27,Medicine,4.4,Graduate,5,Male
+787,Mr. Richard Taylor,29,Mathematics,2.34,Studying,2,Male
+788,Mr. David Taylor,17,History,4.55,Academic Leave,2,Male
+789,Mr. Richard Davis,29,Computer Science,4.9,Graduate,5,Male
+790,Mr. Richard Williams,17,Medicine,3.41,Studying,3,Male
+791,Mr. Robert Brown,27,Mathematics,2.29,Expelled,3,Male
+792,Ms. Elizabeth Taylor,24,Mathematics,2.42,Graduate,6,Female
+793,Mrs. Maria Brown,17,History,2.96,Expelled,1,Female
+794,Mrs. Susan Jones,18,Computer Science,3.39,Academic Leave,4,Female
+795,Ms. Elizabeth Davis,21,Computer Science,2.88,Studying,5,Female
+796,Miss Jennifer Williams,24,Mathematics,4.55,Studying,1,Female
+797,Mr. William Smith,21,Physics,3.05,Graduate,5,Male
+798,Ms. Patricia Wilson,30,Law,2.1,Graduate,1,Female
+799,Ms. Mary Taylor,25,Medicine,4.41,Academic Leave,6,Female
+800,Mr. David Miller,18,Economics,2.76,Academic Leave,1,Male
+801,Mr. Richard Taylor,20,Medicine,3.17,Expelled,5,Male
+802,Mr. Charles Johnson,29,Mathematics,2.72,Graduate,4,Male
+803,Mr. John Brown,27,Physics,2.5,Graduate,5,Male
+804,Mr. Joseph Garcia,17,Computer Science,2.2,Studying,5,Male
+805,Mrs. Elizabeth Davis,27,Physics,2.36,Studying,5,Female
+806,Mr. William Williams,22,Economics,2.07,Graduate,1,Male
+807,Mr. James Williams,20,Philology,4.51,Studying,1,Male
+808,Mr. Robert Garcia,26,Law,3.58,Academic Leave,4,Male
+809,Mr. John Davis,25,Mathematics,4.33,Expelled,2,Male
+810,Mrs. Barbara Jones,23,Law,4.25,Academic Leave,2,Female
+811,Miss Margaret Williams,20,Medicine,4.45,Academic Leave,1,Female
+812,Miss Barbara Williams,20,Law,4.34,Expelled,2,Female
+813,Miss Maria Taylor,24,History,2.91,Graduate,6,Female
+814,Ms. Barbara Jones,30,Physics,2.03,Expelled,5,Female
+815,Mr. Thomas Garcia,26,Law,3.89,Studying,3,Male
+816,Mr. David Smith,21,Computer Science,3.9,Expelled,5,Male
+817,Miss Patricia Johnson,29,Physics,3.59,Graduate,6,Female
+818,Ms. Patricia Jones,23,Computer Science,2.27,Studying,2,Female
+819,Mr. Robert Smith,18,Philology,4.73,Expelled,6,Male
+820,Miss Dorothy Garcia,29,History,2.99,Graduate,4,Female
+821,Miss Mary Taylor,28,History,3.24,Academic Leave,1,Female
+822,Mr. Richard Miller,30,Philology,3.92,Academic Leave,2,Male
+823,Mr. Richard Brown,17,History,2.02,Studying,2,Male
+824,Miss Margaret Jones,18,Mathematics,4.28,Graduate,6,Female
+825,Mr. James Brown,21,Medicine,4.88,Graduate,4,Male
+826,Mr. James Garcia,30,Medicine,2.6,Graduate,2,Male
+827,Mr. Joseph Smith,18,Philology,2.82,Graduate,5,Male
+828,Ms. Linda Smith,23,Economics,4.63,Studying,4,Female
+829,Mrs. Jennifer Miller,25,Law,4.33,Graduate,6,Female
+830,Mrs. Elizabeth Jones,26,Law,4.94,Academic Leave,2,Female
+831,Mr. Michael Davis,25,Law,2.08,Expelled,2,Male
+832,Mr. Robert Jones,20,Physics,2.61,Academic Leave,4,Male
+833,Mr. John Brown,19,Philology,4.43,Academic Leave,6,Male
+834,Mrs. Linda Garcia,29,Medicine,2.37,Academic Leave,2,Female
+835,Mr. James Davis,17,Mathematics,3.63,Graduate,5,Male
+836,Mr. James Smith,29,Physics,3.59,Academic Leave,4,Male
+837,Ms. Patricia Davis,25,Mathematics,2.29,Studying,1,Female
+838,Mr. Charles Johnson,29,Medicine,4.12,Studying,6,Male
+839,Ms. Patricia Davis,21,Mathematics,2.5,Graduate,6,Female
+840,Mr. Charles Jones,29,Law,4.93,Academic Leave,2,Male
+841,Mr. Robert Taylor,26,Economics,4.17,Expelled,6,Male
+842,Miss Susan Wilson,20,Physics,3.42,Graduate,6,Female
+843,Mrs. Susan Jones,28,Physics,4.07,Graduate,4,Female
+844,Mr. Richard Garcia,24,Computer Science,3.6,Graduate,2,Male
+845,Ms. Barbara Davis,18,Law,3.9,Graduate,2,Female
+846,Mr. John Brown,17,Economics,3.84,Graduate,3,Male
+847,Miss Margaret Smith,18,Mathematics,3.28,Academic Leave,5,Female
+848,Ms. Jennifer Miller,24,Computer Science,3.54,Expelled,3,Female
+849,Mr. William Jones,25,Economics,4.77,Studying,4,Male
+850,Mr. Robert Williams,26,Computer Science,3.68,Studying,4,Male
+851,Miss Linda Davis,22,History,4.2,Expelled,4,Female
+852,Miss Dorothy Brown,28,Philology,4.02,Academic Leave,3,Female
+853,Mrs. Dorothy Davis,30,Physics,3.03,Studying,5,Female
+854,Miss Elizabeth Brown,21,Law,4.2,Academic Leave,5,Female
+855,Mr. John Jones,29,Law,2.96,Graduate,2,Male
+856,Mr. David Garcia,19,History,4.33,Graduate,5,Male
+857,Mrs. Linda Wilson,28,Law,2.26,Graduate,6,Female
+858,Miss Jennifer Wilson,18,Computer Science,4.37,Academic Leave,5,Female
+859,Mrs. Barbara Miller,23,History,3.99,Academic Leave,3,Female
+860,Mr. David Garcia,30,Law,4.64,Academic Leave,3,Male
+861,Mr. William Johnson,20,Economics,2.28,Expelled,5,Male
+862,Mr. Robert Jones,29,Philology,2.57,Academic Leave,5,Male
+863,Mrs. Jennifer Davis,19,Law,2.61,Studying,5,Female
+864,Mr. David Davis,20,Computer Science,3.64,Academic Leave,6,Male
+865,Mr. Robert Smith,24,Economics,4.0,Graduate,3,Male
+866,Mr. David Miller,19,Philology,3.02,Studying,6,Male
+867,Mr. Charles Taylor,26,Philology,4.51,Studying,3,Male
+868,Mr. James Wilson,26,Economics,2.43,Academic Leave,6,Male
+869,Ms. Jennifer Smith,17,Medicine,2.74,Studying,3,Female
+870,Miss Elizabeth Garcia,18,Economics,4.9,Expelled,5,Female
+871,Mr. Michael Miller,18,Economics,2.63,Graduate,1,Male
+872,Ms. Margaret Smith,17,History,3.92,Studying,2,Female
+873,Ms. Susan Miller,17,Mathematics,4.15,Expelled,6,Female
+874,Ms. Margaret Miller,27,History,3.53,Studying,3,Female
+875,Mrs. Mary Miller,20,Law,3.64,Graduate,3,Female
+876,Ms. Dorothy Brown,19,Law,4.67,Studying,6,Female
+877,Mrs. Linda Taylor,29,Computer Science,2.92,Graduate,3,Female
+878,Miss Susan Garcia,26,Law,2.26,Studying,1,Female
+879,Mr. William Garcia,27,Mathematics,4.65,Expelled,4,Male
+880,Mrs. Jennifer Garcia,22,Physics,2.81,Studying,5,Female
+881,Ms. Jennifer Jones,21,Mathematics,4.3,Expelled,5,Female
+882,Mr. Joseph Williams,28,Philology,2.18,Studying,6,Male
+883,Ms. Maria Brown,27,Economics,2.34,Expelled,4,Female
+884,Mr. Charles Wilson,28,Computer Science,3.95,Academic Leave,2,Male
+885,Mr. William Williams,30,Medicine,3.24,Studying,6,Male
+886,Mr. John Smith,17,Economics,4.36,Expelled,4,Male
+887,Mr. Charles Davis,26,Mathematics,2.5,Expelled,4,Male
+888,Mrs. Maria Smith,20,Computer Science,4.03,Expelled,1,Female
+889,Mr. Michael Jones,24,History,2.51,Expelled,2,Male
+890,Mr. Joseph Taylor,26,Physics,4.88,Graduate,2,Male
+891,Mr. Thomas Wilson,27,History,3.74,Expelled,1,Male
+892,Mr. Richard Davis,20,Law,3.27,Academic Leave,1,Male
+893,Mr. Charles Johnson,20,Medicine,3.56,Academic Leave,4,Male
+894,Mrs. Patricia Johnson,24,Physics,4.26,Academic Leave,2,Female
+895,Miss Mary Wilson,26,Economics,4.0,Expelled,4,Female
+896,Ms. Linda Jones,24,History,2.73,Academic Leave,5,Female
+897,Mrs. Linda Taylor,19,Law,4.7,Expelled,2,Female
+898,Ms. Margaret Jones,21,Physics,2.15,Graduate,3,Female
+899,Mr. Thomas Davis,25,History,2.43,Studying,6,Male
+900,Mr. John Taylor,25,Philology,4.49,Expelled,6,Male
+901,Mrs. Dorothy Williams,21,Medicine,4.61,Expelled,1,Female
+902,Mrs. Jennifer Smith,20,Physics,4.54,Graduate,4,Female
+903,Mr. Michael Taylor,17,History,4.1,Expelled,3,Male
+904,Mrs. Elizabeth Smith,20,Law,2.7,Studying,3,Female
+905,Mr. James Williams,25,Law,2.81,Graduate,5,Male
+906,Ms. Patricia Davis,20,Mathematics,4.38,Studying,1,Female
+907,Mr. Joseph Johnson,23,Medicine,3.58,Academic Leave,3,Male
+908,Mr. Michael Johnson,25,History,4.77,Graduate,2,Male
+909,Mrs. Barbara Brown,17,Philology,2.53,Academic Leave,6,Female
+910,Mr. Thomas Brown,17,Medicine,2.53,Graduate,3,Male
+911,Miss Margaret Jones,21,Physics,4.07,Graduate,2,Female
+912,Mrs. Margaret Johnson,29,History,4.95,Graduate,3,Female
+913,Mr. David Smith,25,Medicine,2.81,Expelled,5,Male
+914,Mrs. Jennifer Johnson,26,Computer Science,2.67,Studying,6,Female
+915,Mr. Michael Davis,28,Economics,3.54,Studying,4,Male
+916,Mrs. Dorothy Johnson,28,Mathematics,3.28,Studying,2,Female
+917,Mr. John Smith,21,Physics,2.15,Graduate,1,Male
+918,Ms. Barbara Miller,29,Physics,3.2,Expelled,3,Female
+919,Mr. Michael Miller,21,Law,2.63,Studying,6,Male
+920,Ms. Maria Taylor,24,Physics,2.55,Studying,2,Female
+921,Ms. Elizabeth Wilson,30,Medicine,2.24,Academic Leave,1,Female
+922,Mr. Charles Davis,24,Philology,4.21,Academic Leave,3,Male
+923,Miss Margaret Wilson,29,Philology,2.3,Studying,4,Female
+924,Miss Jennifer Garcia,26,History,4.85,Graduate,3,Female
+925,Mr. William Taylor,30,Physics,2.59,Academic Leave,3,Male
+926,Mr. David Wilson,25,Mathematics,3.25,Academic Leave,1,Male
+927,Mr. Thomas Wilson,19,Law,4.73,Graduate,5,Male
+928,Ms. Margaret Jones,25,Physics,4.41,Expelled,4,Female
+929,Mr. Charles Smith,23,Physics,3.63,Expelled,3,Male
+930,Mr. John Williams,28,Philology,2.01,Graduate,2,Male
+931,Mr. Robert Brown,29,Economics,3.46,Academic Leave,5,Male
+932,Mrs. Dorothy Garcia,28,Computer Science,3.54,Academic Leave,2,Female
+933,Mr. David Smith,25,Law,3.84,Studying,1,Male
+934,Mrs. Linda Taylor,17,History,4.18,Graduate,6,Female
+935,Mrs. Patricia Brown,28,History,2.98,Graduate,5,Female
+936,Ms. Jennifer Miller,27,Law,3.45,Studying,3,Female
+937,Mr. Michael Wilson,18,Physics,3.38,Graduate,6,Male
+938,Miss Margaret Wilson,23,Economics,3.74,Expelled,5,Female
+939,Mr. Joseph Miller,27,Economics,4.95,Studying,5,Male
+940,Mr. William Taylor,17,Physics,3.27,Graduate,6,Male
+941,Miss Margaret Brown,18,Economics,3.38,Studying,5,Female
+942,Mr. Joseph Taylor,26,Medicine,3.01,Academic Leave,6,Male
+943,Mr. Thomas Taylor,26,Medicine,4.82,Academic Leave,6,Male
+944,Miss Mary Smith,30,Computer Science,2.15,Graduate,2,Female
+945,Mr. David Garcia,21,History,3.28,Academic Leave,2,Male
+946,Mr. Thomas Smith,26,Economics,2.61,Graduate,2,Male
+947,Miss Susan Williams,18,History,4.27,Graduate,1,Female
+948,Ms. Patricia Taylor,17,History,2.01,Studying,5,Female
+949,Miss Elizabeth Williams,22,Philology,3.2,Academic Leave,2,Female
+950,Mrs. Patricia Miller,19,Philology,4.17,Expelled,5,Female
+951,Mrs. Maria Brown,24,Philology,4.53,Graduate,3,Female
+952,Mrs. Linda Jones,26,Economics,2.17,Academic Leave,4,Female
+953,Miss Barbara Garcia,23,Philology,4.7,Graduate,3,Female
+954,Ms. Maria Wilson,24,Philology,3.83,Academic Leave,2,Female
+955,Miss Maria Williams,29,History,4.84,Studying,6,Female
+956,Ms. Margaret Davis,18,Medicine,3.36,Studying,4,Female
+957,Mr. Charles Davis,27,Philology,3.85,Studying,5,Male
+958,Mr. Thomas Smith,20,Mathematics,3.08,Graduate,3,Male
+959,Mr. William Wilson,25,Medicine,3.59,Academic Leave,1,Male
+960,Ms. Dorothy Jones,21,Philology,3.19,Expelled,6,Female
+961,Ms. Linda Miller,20,Mathematics,4.31,Studying,4,Female
+962,Mr. William Garcia,17,Philology,2.88,Expelled,6,Male
+963,Ms. Susan Taylor,17,Mathematics,4.86,Expelled,4,Female
+964,Ms. Susan Johnson,20,Philology,4.3,Expelled,1,Female
+965,Miss Dorothy Smith,21,Economics,2.93,Graduate,5,Female
+966,Mr. John Brown,22,Mathematics,3.48,Expelled,4,Male
+967,Mr. Charles Davis,30,Law,2.68,Academic Leave,2,Male
+968,Mr. Joseph Jones,30,Mathematics,2.39,Studying,5,Male
+969,Ms. Elizabeth Garcia,18,History,3.22,Academic Leave,6,Female
+970,Miss Barbara Johnson,22,Physics,3.05,Expelled,1,Female
+971,Mrs. Linda Wilson,17,History,3.26,Expelled,4,Female
+972,Mr. Richard Johnson,28,Law,3.09,Expelled,5,Male
+973,Mr. Michael Wilson,19,Philology,4.43,Expelled,2,Male
+974,Mr. Michael Garcia,29,Computer Science,3.51,Graduate,4,Male
+975,Mrs. Susan Smith,17,Medicine,4.6,Studying,4,Female
+976,Mr. Thomas Jones,25,Economics,3.43,Expelled,6,Male
+977,Miss Barbara Jones,19,Physics,4.61,Graduate,2,Female
+978,Miss Elizabeth Williams,22,Philology,4.02,Academic Leave,6,Female
+979,Mr. Michael Jones,22,Philology,2.1,Academic Leave,5,Male
+980,Mr. Charles Garcia,18,History,2.16,Graduate,6,Male
+981,Miss Barbara Taylor,27,Medicine,3.04,Expelled,3,Female
+982,Miss Maria Garcia,19,History,4.23,Expelled,2,Female
+983,Mr. David Williams,29,Law,3.74,Studying,5,Male
+984,Ms. Patricia Smith,29,Computer Science,3.13,Expelled,2,Female
+985,Mr. David Wilson,27,Physics,3.53,Academic Leave,4,Male
+986,Mr. James Wilson,19,History,4.0,Studying,2,Male
+987,Mr. Robert Brown,21,Economics,2.71,Expelled,3,Male
+988,Mr. William Brown,17,Philology,4.95,Academic Leave,4,Male
+989,Miss Patricia Davis,19,Philology,4.42,Expelled,2,Female
+990,Mr. David Smith,19,Computer Science,4.53,Expelled,4,Male
+991,Mr. Joseph Williams,18,Economics,4.85,Expelled,3,Male
+992,Mrs. Linda Brown,25,Law,3.45,Studying,3,Female
+993,Mr. Robert Taylor,19,Medicine,2.56,Studying,3,Male
+994,Mr. Robert Miller,26,Computer Science,3.71,Graduate,2,Male
+995,Ms. Dorothy Miller,22,Law,3.83,Expelled,5,Female
+996,Mr. David Davis,30,History,2.82,Expelled,1,Male
+997,Mr. Richard Johnson,29,History,3.4,Expelled,1,Male
+998,Mrs. Maria Brown,23,Medicine,2.5,Academic Leave,1,Female
+999,Mr. James Williams,30,Philology,3.91,Studying,1,Male
+1000,Mrs. Susan Wilson,29,Computer Science,3.3,Academic Leave,5,Female
+1001,Mr. David Williams,21,Mathematics,3.67,Graduate,6,Male
+1002,Mr. Charles Davis,26,Physics,4.13,Graduate,1,Male
+1003,Ms. Jennifer Brown,30,Law,3.92,Expelled,5,Female
+1004,Mr. James Brown,26,Economics,2.38,Expelled,2,Male
+1005,Mrs. Linda Miller,21,Computer Science,2.3,Academic Leave,5,Female
+1006,Mrs. Linda Smith,27,Philology,4.94,Expelled,1,Female
+1007,Mr. Robert Smith,18,Physics,3.73,Academic Leave,1,Male
+1008,Miss Susan Taylor,28,Economics,2.06,Expelled,2,Female
+1009,Mr. Richard Brown,25,Philology,3.65,Graduate,3,Male
+1010,Miss Elizabeth Garcia,24,History,3.96,Academic Leave,3,Female
+1011,Miss Margaret Miller,30,History,2.18,Expelled,6,Female
+1012,Mr. James Brown,30,Physics,3.37,Expelled,4,Male
+1013,Miss Dorothy Miller,18,Economics,3.56,Expelled,3,Female
+1014,Mr. James Davis,19,Law,2.09,Studying,3,Male
+1015,Ms. Mary Jones,24,Computer Science,3.04,Graduate,6,Female
+1016,Mr. Joseph Davis,30,Medicine,4.49,Academic Leave,6,Male
+1017,Mr. John Garcia,18,Physics,4.73,Academic Leave,5,Male
+1018,Mr. William Taylor,30,Computer Science,2.02,Studying,4,Male
+1019,Mr. John Brown,30,Economics,4.49,Graduate,1,Male
+1020,Miss Maria Johnson,29,Mathematics,3.83,Expelled,1,Female
+1021,Mr. Charles Wilson,19,Mathematics,4.1,Expelled,1,Male
+1022,Mr. William Brown,18,Law,3.27,Graduate,4,Male
+1023,Mrs. Susan Taylor,18,Economics,3.97,Graduate,3,Female
+1024,Mrs. Linda Taylor,19,Mathematics,4.95,Academic Leave,3,Female
+1025,Mrs. Margaret Brown,29,Philology,3.74,Studying,5,Female
+1026,Mrs. Margaret Williams,30,Mathematics,4.51,Academic Leave,6,Female
+1027,Mr. Thomas Smith,21,Law,2.27,Graduate,4,Male
+1028,Mr. Joseph Miller,24,Medicine,2.12,Academic Leave,5,Male
+1029,Ms. Patricia Wilson,29,Law,4.71,Academic Leave,1,Female
+1030,Mr. James Miller,27,Law,4.22,Academic Leave,2,Male
+1031,Mr. James Williams,24,Physics,4.04,Studying,4,Male
+1032,Mrs. Barbara Davis,30,Medicine,2.38,Expelled,5,Female
+1033,Ms. Linda Miller,28,Medicine,2.34,Expelled,4,Female
+1034,Mr. David Johnson,25,Physics,4.67,Academic Leave,2,Male
+1035,Mr. James Miller,21,History,3.21,Academic Leave,6,Male
+1036,Miss Margaret Johnson,27,Computer Science,4.65,Graduate,4,Female
+1037,Ms. Maria Jones,19,Computer Science,4.83,Studying,1,Female
+1038,Ms. Margaret Miller,28,Physics,2.02,Academic Leave,3,Female
+1039,Mr. James Johnson,20,Philology,2.8,Expelled,1,Male
+1040,Miss Susan Davis,20,Law,2.57,Academic Leave,3,Female
+1041,Mrs. Mary Miller,27,Law,3.12,Graduate,4,Female
+1042,Mr. Joseph Taylor,18,History,3.57,Graduate,4,Male
+1043,Miss Maria Wilson,17,Law,3.18,Expelled,6,Female
+1044,Mr. Robert Smith,23,Medicine,4.27,Academic Leave,2,Male
+1045,Miss Margaret Garcia,29,Mathematics,2.16,Studying,2,Female
+1046,Mr. William Miller,21,Medicine,4.44,Academic Leave,5,Male
+1047,Mr. Michael Wilson,19,Medicine,4.62,Graduate,1,Male
+1048,Miss Margaret Williams,23,Medicine,4.58,Academic Leave,5,Female
+1049,Mr. Robert Williams,18,History,4.48,Academic Leave,4,Male
+1050,Mr. David Miller,27,Philology,2.19,Academic Leave,5,Male
+1051,Mr. William Williams,19,Physics,3.06,Graduate,2,Male
+1052,Mr. David Williams,20,Economics,3.37,Expelled,1,Male
+1053,Mr. Joseph Davis,27,Mathematics,4.57,Studying,4,Male
+1054,Mr. Thomas Williams,20,Computer Science,4.45,Graduate,1,Male
+1055,Ms. Susan Taylor,20,Physics,4.29,Expelled,6,Female
+1056,Miss Linda Jones,17,Computer Science,4.22,Graduate,2,Female
+1057,Mr. William Wilson,21,Medicine,2.29,Expelled,2,Male
+1058,Mrs. Maria Davis,26,Computer Science,4.09,Academic Leave,2,Female
+1059,Ms. Elizabeth Wilson,23,History,4.47,Studying,3,Female
+1060,Ms. Elizabeth Jones,20,Medicine,2.33,Graduate,5,Female
+1061,Ms. Susan Davis,24,Philology,4.26,Expelled,6,Female
+1062,Mr. Robert Garcia,17,Computer Science,3.1,Graduate,4,Male
+1063,Miss Patricia Davis,25,Mathematics,4.21,Studying,6,Female
+1064,Miss Patricia Taylor,23,Physics,2.5,Expelled,1,Female
+1065,Mrs. Mary Williams,18,Philology,3.0,Graduate,6,Female
+1066,Mr. William Wilson,21,Mathematics,2.59,Expelled,1,Male
+1067,Mr. Richard Johnson,30,Medicine,4.19,Expelled,3,Male
+1068,Mr. John Davis,25,Law,4.18,Studying,5,Male
+1069,Mrs. Mary Wilson,28,Computer Science,3.59,Graduate,6,Female
+1070,Ms. Linda Miller,25,Medicine,3.55,Expelled,2,Female
+1071,Ms. Barbara Johnson,23,Law,2.71,Expelled,1,Female
+1072,Mrs. Mary Williams,27,Law,3.06,Studying,2,Female
+1073,Mr. Richard Miller,22,Physics,2.02,Graduate,2,Male
+1074,Mr. James Miller,26,Medicine,4.98,Academic Leave,6,Male
+1075,Mr. Robert Garcia,23,Physics,2.35,Studying,3,Male
+1076,Mr. William Smith,25,Mathematics,3.66,Studying,6,Male
+1077,Mr. Thomas Garcia,23,Physics,4.79,Academic Leave,1,Male
+1078,Mr. Michael Davis,21,Physics,2.93,Academic Leave,3,Male
+1079,Ms. Dorothy Jones,24,Physics,4.92,Graduate,3,Female
+1080,Mr. Joseph Johnson,24,History,3.78,Graduate,5,Male
+1081,Mr. James Williams,27,Mathematics,3.0,Studying,3,Male
+1082,Mr. John Jones,25,Mathematics,3.18,Academic Leave,4,Male
+1083,Mr. Joseph Williams,18,Computer Science,4.37,Academic Leave,6,Male
+1084,Mr. William Williams,21,Economics,4.7,Studying,2,Male
+1085,Mr. James Brown,28,Physics,3.86,Studying,1,Male
+1086,Mrs. Mary Brown,22,Philology,4.68,Studying,2,Female
+1087,Mr. Joseph Davis,26,Philology,4.7,Studying,3,Male
+1088,Mr. Richard Johnson,29,History,2.78,Expelled,4,Male
+1089,Mr. John Brown,24,History,2.05,Expelled,1,Male
+1090,Mr. Charles Johnson,23,Physics,3.89,Graduate,4,Male
+1091,Miss Jennifer Johnson,23,Economics,4.14,Graduate,3,Female
+1092,Miss Linda Garcia,23,Mathematics,3.14,Academic Leave,5,Female
+1093,Miss Patricia Davis,22,History,2.48,Studying,1,Female
+1094,Ms. Maria Taylor,24,Philology,4.52,Studying,2,Female
+1095,Mr. Richard Wilson,17,Law,3.77,Graduate,1,Male
+1096,Mr. John Williams,19,Computer Science,4.71,Graduate,3,Male
+1097,Miss Jennifer Davis,30,Mathematics,3.0,Expelled,2,Female
+1098,Mr. Michael Johnson,29,Physics,2.57,Studying,4,Male
+1099,Miss Patricia Brown,22,Law,3.77,Expelled,4,Female
+1100,Miss Margaret Brown,24,Medicine,3.75,Studying,4,Female
+1101,Ms. Patricia Brown,24,History,4.13,Studying,2,Female
+1102,Ms. Margaret Smith,26,Philology,4.1,Graduate,4,Female
+1103,Mr. Charles Brown,23,Computer Science,3.2,Expelled,3,Male
+1104,Mr. John Smith,30,Physics,3.82,Studying,6,Male
+1105,Miss Linda Davis,23,History,4.97,Graduate,2,Female
+1106,Mr. Charles Taylor,30,Law,3.63,Academic Leave,1,Male
+1107,Mr. Robert Smith,22,Computer Science,2.85,Academic Leave,6,Male
+1108,Mrs. Susan Brown,22,Medicine,4.62,Expelled,1,Female
+1109,Mr. William Johnson,25,Economics,4.94,Graduate,5,Male
+1110,Mr. Thomas Smith,25,Physics,4.18,Studying,6,Male
+1111,Mr. Richard Davis,20,Medicine,3.65,Graduate,1,Male
+1112,Mr. David Miller,25,Economics,3.71,Academic Leave,1,Male
+1113,Mr. Michael Williams,21,History,4.0,Expelled,2,Male
+1114,Mr. Charles Wilson,30,Law,2.96,Academic Leave,5,Male
+1115,Ms. Elizabeth Jones,18,Mathematics,4.51,Expelled,1,Female
+1116,Miss Linda Smith,22,Philology,3.25,Studying,3,Female
+1117,Mr. William Garcia,30,Computer Science,4.64,Expelled,5,Male
+1118,Miss Elizabeth Taylor,28,Physics,4.79,Expelled,4,Female
+1119,Mrs. Barbara Wilson,22,Economics,3.47,Studying,2,Female
+1120,Mr. Richard Wilson,18,Computer Science,4.42,Graduate,2,Male
+1121,Mrs. Jennifer Garcia,25,Computer Science,2.46,Academic Leave,3,Female
+1122,Mrs. Linda Davis,26,History,4.37,Studying,3,Female
+1123,Mr. William Johnson,25,Medicine,4.26,Academic Leave,3,Male
+1124,Ms. Barbara Williams,28,Philology,3.14,Studying,2,Female
+1125,Mr. Thomas Wilson,17,Philology,4.33,Graduate,5,Male
+1126,Miss Maria Johnson,28,Law,4.02,Expelled,3,Female
+1127,Ms. Elizabeth Jones,17,Philology,2.32,Graduate,5,Female
+1128,Miss Mary Garcia,23,Mathematics,4.29,Academic Leave,2,Female
+1129,Mr. David Johnson,29,Medicine,2.36,Academic Leave,5,Male
+1130,Ms. Mary Taylor,18,Physics,4.39,Expelled,5,Female
+1131,Ms. Patricia Garcia,20,Physics,4.06,Academic Leave,4,Female
+1132,Mrs. Mary Garcia,24,Physics,3.15,Academic Leave,2,Female
